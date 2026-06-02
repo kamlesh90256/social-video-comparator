@@ -1,0 +1,6 @@
+{
+  "name": "Social Video Comparator",
+  "description": "Cross-platform video analytics comparator that uses Gemini to analyze transcripts, hooks, and retention between YouTube videos and Instagram Reels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
